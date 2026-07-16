@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="GRABBY Privacy Policy" />
+    <title>GRABBY Privacy Policy</title>
+    <style>
+      :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #242124; background: #faf8f6; }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0 96px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 48px; font-weight: 750; letter-spacing: -.02em; }
+      .mark { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 9px; color: white; background: linear-gradient(135deg, #e8459a, #ff6958); }
+      h1 { margin: 0 0 10px; font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1; letter-spacing: -.055em; }
+      .updated { margin: 0 0 48px; color: #746d72; }
+      h2 { margin: 38px 0 12px; font-size: 1.08rem; letter-spacing: -.015em; }
+      p, li { color: #514b4f; line-height: 1.72; }
+      ul { padding-left: 22px; }
+      a { color: #c72f79; }
+      footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid #e5dfdc; color: #746d72; font-size: .9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand"><span class="mark">G</span> GRABBY</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: July 15, 2026</p>
+
+      <p>GRABBY is a browser-based developer tool for inspecting and rearranging user interface components on pages the user opens in Chrome.</p>
+
+      <h2>Data handled by the extension</h2>
+      <p>To provide its user-facing features, GRABBY processes website content locally in the browser tab, including:</p>
+      <ul>
+        <li>DOM elements, visible text, element attributes, styles, and component metadata used for inspection</li>
+        <li>The current page URL and development source metadata when available</li>
+        <li>Runtime layout changes made by the user with Reorder or Float</li>
+        <li>Component and layout summaries that the user explicitly chooses to copy to the clipboard</li>
+      </ul>
+      <p>GRABBY does not read or store passwords, authentication cookies, payment data, or browser history.</p>
+
+      <h2>How data is used</h2>
+      <p>Website content is used only to display inspection controls, component outlines, the Layers panel, responsive preview, and user-directed runtime layout changes.</p>
+      <p>GRABBY may contact the current page's own development server to resolve source-file metadata when that capability is provided by the framework. This communication stays between the browser and the website or development server selected by the user.</p>
+
+      <h2>Collection, storage, and sharing</h2>
+      <ul>
+        <li>GRABBY has no developer-operated backend, analytics, advertising, tracking, or user accounts.</li>
+        <li>GRABBY does not transmit website content or browsing activity to GRABBY's developer or third parties.</li>
+        <li>GRABBY does not sell or share user data.</li>
+        <li>GRABBY does not persist inspected website content or runtime layout changes. Reloading the page clears those changes.</li>
+        <li>Clipboard output is created only after an explicit user action and remains under the user's control.</li>
+      </ul>
+
+      <h2>Permissions and site access</h2>
+      <p>GRABBY requests temporary <code>activeTab</code> access only after the user clicks its extension icon. It then injects locally bundled scripts into that tab so its toolbar can inspect and manipulate the page selected by the user. The <code>webNavigation</code> permission is used only to detect and enable GRABBY inside the responsive preview frame created in that same tab.</p>
+      <p>The extension does not run on Chrome internal pages such as <code>chrome://extensions</code>.</p>
+
+      <h2>Remote code</h2>
+      <p>All executable code is bundled with the extension. GRABBY does not download or execute remote JavaScript or WebAssembly.</p>
+
+      <h2>Data retention and deletion</h2>
+      <p>GRABBY does not maintain a user database. Runtime inspection state exists only in the active page and is removed when the page is refreshed or closed. Users can remove all extension code and settings by uninstalling GRABBY from Chrome.</p>
+
+      <h2>Limited Use</h2>
+      <p>GRABBY's use of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. Data access is limited to providing and improving the extension's user-facing UI inspection and layout features.</p>
+
+      <h2>Third-party code</h2>
+      <p>GRABBY bundles React Grab under the MIT License. No remote code is loaded at runtime.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions or support, email <a href="mailto:supchiro.apps@gmail.com">supchiro.apps@gmail.com</a>.</p>
+
+      <footer>© 2026 GRABBY</footer>
+    </main>
+  </body>
+</html>
